@@ -11,7 +11,7 @@
 
     <modules>
         <module>java-25</module>
-        <module>java-25</module>
+        <module>java-21</module>
     </modules>
 
     <properties>
