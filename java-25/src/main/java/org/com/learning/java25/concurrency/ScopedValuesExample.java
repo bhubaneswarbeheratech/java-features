@@ -18,5 +18,6 @@ public class ScopedValuesExample {
 
     private static void processPayment() {
         System.out.println("Current user: " + USER.get());
+
     }
 }
