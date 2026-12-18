@@ -1,4 +1,4 @@
-package org.example.oops;
+package org.example.OOPS;
 
 abstract public class Card implements PaymentMethod{
     protected String cardNo;

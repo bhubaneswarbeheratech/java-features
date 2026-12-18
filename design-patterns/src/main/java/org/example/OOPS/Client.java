@@ -1,4 +1,4 @@
-package org.example.oops;
+package org.example.OOPS;
 
 public class Client {
     public static void main(String[] args) {
